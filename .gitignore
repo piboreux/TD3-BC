@@ -1,0 +1,16 @@
+# Environnement Python
+.venv/
+venv/
+
+# Fichiers temporaires Python
+__pycache__/
+*.py[cod]
+
+# Configuration locale
+.env
+
+# Fichiers système
+.DS_Store
+
+# Dépôt Spinning Up original (code de référence externe)
+references/spinningup/
